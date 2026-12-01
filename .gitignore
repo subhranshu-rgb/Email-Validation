@@ -1,0 +1,10 @@
+# This is a PUBLIC repo used ONLY to host release EXEs (GitHub Releases).
+# Do NOT commit source code or anything with secrets (API keys, DB passwords).
+# Everything is ignored by default; the README is force-added in the commit.
+
+# ignore everything
+*
+
+# ...but allow these safe files
+!.gitignore
+!README.md
